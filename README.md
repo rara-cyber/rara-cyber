@@ -16,6 +16,6 @@ I founded [SIÁN Agency](https://sian-agency.online/) and build [ReelScribe](htt
 
 ## Other tools I maintain
 
-- [Claude Usage Bar](https://github.com/rara-cyber/claude-usage-mac-toolbar) shows Claude usage and forecasts in the macOS menu bar.
+- [Claude Usage Bar](https://github.com/rara-cyber/claude-usage-mac-toolbar) shows Claude Code usage and reset times in the macOS menu bar.
 - [Svix webhook verification for n8n](https://github.com/rara-cyber/n8n-nodes-svix-webhook-verify) checks webhook signatures before a workflow runs.
 - [ApifyIntel SDK](https://github.com/rara-cyber/apifyintel-js) helps developers discover and monitor Apify Actors from TypeScript.
